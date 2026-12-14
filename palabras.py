@@ -1,0 +1,28 @@
+CATEGORIAS = {
+    "BALLENA": "Animales",
+    "DELFIN": "Animales",
+    "ELEFANTE": "Animales",
+    "RINOCERONTE": "Animales",
+    "BANANA": "Frutas",
+    "GUANABANA": "Frutas",
+    "MANGO": "Frutas",
+    "PERA": "Frutas",
+    "GUITARRA": "Instrumentos",
+    "PIANO": "Instrumentos",
+    "TAMBOR": "Instrumentos",
+    "TROMPETA": "Instrumentos",
+    "CASCADA": "Naturaleza",
+    "CORDILLERA": "Naturaleza",
+    "MONTAÑA": "Naturaleza",
+    "NEBLINA": "Naturaleza",
+    "COMPUTADORA": "Tecnología",
+    "PROGRAMA": "Tecnología",
+    "TECLADO": "Tecnología",
+    "PANTALLA": "Tecnología",
+    "ASTEROIDE": "Espacio",
+    "COMETA": "Espacio",
+    "PLANETA": "Espacio",
+    "TELESCOPIO": "Espacio",
+}
+
+PALABRAS = tuple(CATEGORIAS)
