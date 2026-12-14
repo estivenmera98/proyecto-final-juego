@@ -7,7 +7,6 @@ Proyecto de Lógica de Programación. El jugador elige la dificultad e intenta d
 ## Integrantes
 
 - [Estiven Mera (@estivenmera98)](https://github.com/estivenmera98)
-- [@wilixs102](https://github.com/wilixs102)
 
 ## Objetivo del sistema
 
